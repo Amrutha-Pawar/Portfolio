@@ -1,0 +1,133 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:white;
+color:#333;
+}
+
+
+/* HERO */
+
+.hero{
+padding:160px 20px 120px;
+background:linear-gradient(135deg,#f0f9ff,#ffffff);
+}
+
+.hero-title{
+font-size:60px;
+font-weight:700;
+}
+
+.highlight{
+color:#2563eb;
+}
+
+.subtitle{
+color:#555;
+margin-top:10px;
+font-size:24px;
+}
+
+.hero-text{
+margin-top:15px;
+color:#666;
+}
+
+
+/* SECTIONS */
+
+section{
+padding:80px 0;
+}
+
+h2{
+font-weight:600;
+margin-bottom:40px;
+}
+
+
+/* SKILLS */
+
+.skill-card{
+background:#f9fafb;
+padding:30px;
+border-radius:12px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-6px);
+}
+
+
+/* PROJECTS */
+
+.project-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+margin-bottom:20px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-6px);
+}
+
+
+/* CONTACT */
+
+#contact{
+background:#f9fafb;
+}
+
+#contact a{
+color:#2563eb;
+text-decoration:none;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.project-card .btn{
+margin-top:10px;
+margin-right:10px;
+border-radius:8px;
+padding:8px 16px;
+font-size:14px;
+}
+
+.social-links{
+margin-top:20px;
+}
+
+.social-links a{
+font-size:28px;
+margin:0 15px;
+color:#2563eb;
+transition:0.3s;
+}
+
+.social-links a:hover{
+color:#111;
+transform:scale(1.2);
+}
+
+#achievements ul{
+text-align:left;
+line-height:1.8;
+}
